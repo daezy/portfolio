@@ -77,7 +77,7 @@ const About = () => {
             Open to Senior &amp; Founding Engineer roles
           </span>
           <span className="inline-flex items-center rounded-full border border-white/10 bg-[#131415] px-4 py-2 text-[#C5C8D3]">
-            Remote &middot; Lagos, Nigeria (WAT / UTC+1)
+            Remote &middot; Africa
           </span>
         </div>
 
