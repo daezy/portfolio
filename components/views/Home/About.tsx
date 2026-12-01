@@ -81,32 +81,33 @@ const About = () => {
         </div>
 
         <p ref={p1Ref}>
-          At Veilo Layer, I joined a founding team of five engineers on contract to build a Solana
-          privacy wallet. I co-designed and implemented Rust/Anchor programs
-          and backend services for shielded balances, private username transfers,
-          and in-wallet swaps. I also ship features across the web app, mobile
-          apps, and Chrome extension.
+          I build web and mobile applications, backend services, and blockchain
+          software. My work covers the screens people use, the APIs behind them,
+          and the databases, payments, and integrations that keep the product running.
         </p>
         <p ref={p2Ref}>
-          I work full time as Lead Software Engineer &amp; Technical Partner at
-          Alpha Developments. I have led 5+ developers across project teams,
-          designed systems, reviewed code, and mentored developers. My work
-          includes trading automation for 100+ users, live streaming with LiveKit
-          for Turbo, EVM app interfaces, and Docker and CI/CD for 3+ backend services.
+          On the frontend, I build customer journeys such as onboarding, checkout,
+          order tracking, and wallet interactions, alongside dashboards for managing
+          the business behind the app. I work with React and Next.js for the web
+          and React Native for mobile.
         </p>
         <p ref={p3Ref}>
-          On contract at Areaa Technologies, I built the Express/TypeScript API,
-          Next.js website, and admin dashboard, with another developer contributing
-          to the backend. I built buyer and merchant pages, order and dispute
-          screens, and Paystack integrations for checkout, merchant payments, and
-          payouts. The frontend uses TanStack Query and Zustand.
+          On the backend, I design APIs, structure data, automate background work,
+          and connect external services. I&apos;ve built buyer payments and merchant
+          payouts, automated trading systems, live streaming features, and tools
+          that use AI to analyse survey responses.
         </p>
         <p>
-          I like taking responsibility for a system through its whole life:
-          the schema, the API, the interface, the deployment, and the bug report
-          that arrives after launch. Over 5+ years, that has taken me from MERN
-          applications to trading systems and Solana programs. The common thread
-          is staying with the work once people start using it.
+          My blockchain work includes Solana programs, wallet applications,
+          private transfers, and trading from shielded balances. It involves both
+          the protocol logic and the interfaces people use to interact with it.
+        </p>
+        <p>
+          I work mainly with TypeScript, Node.js, Python, and Rust. Beyond
+          implementation, I plan systems, lead developers, review code, deploy
+          applications, and resolve problems after launch. I&apos;m comfortable
+          taking responsibility for a feature across the whole product, from the
+          interface to the services underneath it.
         </p>
       </Container>
     </div>
