@@ -103,19 +103,16 @@ const Hero = () => {
             ref={h1Ref}
             className="font-display font-extrabold text-hero mb-5"
           >
-            I build software
+            Software engineer.
             <br className="hidden sm:block" />
-            {" "}for the web and blockchain.
+            {" "}Web &amp; blockchain.
           </h1>
           <p
             ref={pRef}
             className="text-[#C5C8D3] text-xl font-normal tracking-wide max-w-[500px] mx-auto lg:mx-0"
           >
-            I&apos;m Daniel Ezet Onoriode, a software engineer with 5+ years
-            building APIs, payments, and apps for web and mobile. I&apos;m a
-            founding engineer at Veilo Layer and Lead Software Engineer &amp;
-            Technical Partner at Alpha Developments. I work with TypeScript,
-            React, Node.js, Python, and Rust.
+            I&apos;m Daniel Ezet, a software engineer with 5+ years of experience.
+            I build web and mobile apps, backend systems, and blockchain software.
           </p>
           <div ref={btnGroupRef} className="btn-group flex flex-wrap gap-3 mt-6 justify-center lg:justify-start">
             <a
@@ -125,10 +122,12 @@ const Hero = () => {
               Explore my work
             </a>
             <a
-              href="#resumes"
+              href="/resumes/Daniel_Onoriode_Ezet_Resume_Software_Engineer.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-block bg-transparent border border-[#4A9EFF] text-[#4A9EFF] px-9 py-4 rounded-full hover:bg-[#1C66C2] hover:text-white transition-colors text-sm font-semibold"
             >
-              View résumés
+              View résumé
             </a>
             <div className="basis-full flex justify-center lg:justify-start gap-6 mt-2 text-base text-[#C5C8D3]">
               <a href="https://github.com/daezy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">GitHub</a>
