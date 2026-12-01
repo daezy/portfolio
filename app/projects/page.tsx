@@ -132,9 +132,9 @@ export default function ProjectsPage() {
           ref={subtitleRef}
           className="max-w-[65ch] text-[#C5C8D3] text-[1.0625rem] leading-7 mb-10"
         >
-          Here are selected projects I&apos;ve built across Web3, AI, real-time systems,
-          marketplaces, and developer-focused products — showcasing how I design, engineer, and
-          ship practical software solutions.
+          Protocol engineering, backend services, and product applications.
+          Start with Veilo for atomic private swaps, Areaa for commerce and payments,
+          or Turbo for streaming with LiveKit.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -169,13 +169,8 @@ export default function ProjectsPage() {
                 </div>
 
                 <div className="mt-auto">
-                  <Link href={`/projects/${project.id}`}>
-                    <button
-                      type="button"
-                      className="view-btn bg-[#27292B] text-white text-sm font-semibold px-6 py-2.5 rounded-full flex items-center gap-2"
-                    >
-                      View Project <BsCaretRight />
-                    </button>
+                  <Link href={`/projects/${project.id}`} aria-label={`Explore ${project.title}`} className="view-btn bg-[#27292B] text-white text-sm font-semibold px-6 py-2.5 rounded-full inline-flex items-center gap-2">
+                    Explore project
                   </Link>
                 </div>
               </div>

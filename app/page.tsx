@@ -6,6 +6,7 @@ import Projects from "@/components/views/Home/Projects";
 import Skills from "@/components/views/Home/Skills";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import Resumes from "@/components/views/Home/Resumes";
 
 export default function Home() {
   return (
@@ -16,6 +17,7 @@ export default function Home() {
       <Skills />
       <Projects />
       <Experience />
+      <Resumes />
       <Contact />
       <Footer />
     </main>

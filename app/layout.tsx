@@ -105,6 +105,8 @@ const structuredData = {
         "React",
         "Next.js",
         "Node.js",
+        "Python",
+        "FastAPI",
       ],
       sameAs: [
         socialProfiles.x,

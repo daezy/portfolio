@@ -146,9 +146,10 @@ const Projects = () => {
           Projects
         </h2>
         <p ref={pRef}>
-          Here are selected projects I&apos;ve built across Web3, AI, real-time
-          systems, marketplaces, and developer-focused products — showcasing how
-          I design, engineer, and ship practical software solutions.
+          Veilo Layer for protocol engineering, Areaa for commerce, Turbo for streaming,
+          and SurveyPulse for Python/FastAPI and AI analysis.
+          Each project includes the product context and technology stack;
+          selected projects also explain my contribution and implementation.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8 mb-5">
@@ -179,12 +180,9 @@ const Projects = () => {
                   href={`/projects/${project.id}`}
                   className="inline-block"
                 >
-                  <button
-                    type="button"
-                    className="bg-[#27292B] text-white px-8 mt-4 py-3 rounded-full text-sm font-semibold flex items-center gap-2"
-                  >
-                    View Project <BsCaretRight />
-                  </button>
+                  <span className="bg-[#27292B] text-white px-8 mt-4 py-3 rounded-full text-sm font-semibold flex items-center gap-2">
+                    Explore {project.id === "veilo" ? "Veilo Layer" : project.id === "turbo" ? "Turbo" : "project"}
+                  </span>
                 </Link>
               </div>
             </div>

@@ -148,8 +148,45 @@ export default function ProjectDetail({ id }: { id: string }) {
 
         {/* Info card */}
         <div ref={cardRef} className="bg-[#131415] rounded-[24px] p-6 md:p-8">
-          <h2 className="text-white font-bold text-lg mb-3">Description</h2>
+          {project.role && (
+            <div className="mb-7">
+              <h2 className="text-white font-bold text-lg mb-2">My role</h2>
+              <p className="text-base leading-7">{project.role}</p>
+            </div>
+          )}
+          <h2 className="text-white font-bold text-lg mb-3">The product</h2>
           <p className="text-[#C5C8D3] text-base leading-7">{project.longDescription}</p>
+
+          {project.contributions && (
+            <section className="mt-8" aria-label="My contribution">
+              <h2 className="text-white font-bold text-lg mb-3">My contribution</h2>
+              <ul className="list-disc pl-5 space-y-3 text-base leading-7 max-w-[75ch]">
+                {project.contributions.map((contribution) => (
+                  <li key={contribution}>{contribution}</li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {project.engineering?.map((section) => (
+            <section key={section.heading} className="mt-8 max-w-[75ch]">
+              <h2 className="text-white font-bold text-lg mb-3">{section.heading}</h2>
+              <p className="text-base leading-7">{section.body}</p>
+            </section>
+          ))}
+
+          {project.sourceLinks && (
+            <section className="mt-8" aria-label="Source code">
+              <h2 className="text-white font-bold text-lg mb-3">Explore the code</h2>
+              <ul className="flex flex-wrap gap-x-6 gap-y-3">
+                {project.sourceLinks.map((source) => (
+                  <li key={source.url}>
+                    <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-[#4A9EFF] underline underline-offset-4 hover:text-white">{source.label}</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           <hr className="border-white/10 my-7" />
 
@@ -158,7 +195,7 @@ export default function ProjectDetail({ id }: { id: string }) {
             {project.technologies.map((tech) => (
               <span
                 key={tech}
-                className="border border-[#4ADE80]/60 text-[#4ADE80] text-[13px] px-3.5 py-1.5 rounded-full"
+                className="border border-[#4ADE80]/60 text-[#4ADE80] text-sm px-3.5 py-1.5 rounded-full"
               >
                 {tech}
               </span>

@@ -11,7 +11,7 @@ export const authorName = "Daniel Ezet Onoriode";
 export const jobTitle = "Software Engineer";
 
 export const siteDescription =
-  "Software engineer with 5+ years of experience building web, mobile, and Web3 applications. Turning ideas into powerful digital experiences.";
+  "Daniel Ezet Onoriode builds APIs, payments, web and mobile apps, and blockchain software. Lead Software Engineer & Technical Partner at Alpha Developments, founding engineer at Veilo Layer, and contract Software Engineer at Areaa Technologies.";
 
 export const siteKeywords = [
   "Daniel Ezet",
@@ -23,6 +23,8 @@ export const siteKeywords = [
   "React developer",
   "Next.js developer",
   "TypeScript",
+  "Python",
+  "FastAPI",
   "React Native",
   "blockchain engineer",
   "smart contract developer",

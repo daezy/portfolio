@@ -112,9 +112,10 @@ const Contact = () => {
           ref={subtitleRef}
           className="text-[#C5C8D3] text-lg text-center mb-7 max-w-[512px] mx-auto"
         >
-          Have an exciting project in mind? Let&apos;s bring it to life. Feel
-          free to reach out via email or connect with me on my social channels,
-          i&apos;d love to hear what you&apos;re working on.
+          Hiring a software or blockchain engineer?
+          Tell me about the team, the system you&apos;re building, and where
+          you need help. You can also email me directly at{" "}
+          <a href="mailto:ezetdaniel@gmail.com" className="text-[#4A9EFF] underline underline-offset-4">ezetdaniel@gmail.com</a>.
         </p>
 
         {state.succeeded ? (
@@ -221,7 +222,7 @@ const Contact = () => {
           className="mt-16 flex flex-col items-center gap-5 mx-auto"
         >
           <p className="text-[#C5C8D3] text-base">
-            Here are my socials, can&apos;t wait to hear from you
+            Find my code, professional profile, and updates
           </p>
           <div className="flex items-center gap-6">
             <a

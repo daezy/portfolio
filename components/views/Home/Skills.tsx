@@ -269,8 +269,8 @@ const Skills = () => {
           Skills
         </h2>
         <p ref={pRef}>
-          I work across the full stack, with a focus on clean code, performance,
-          and adaptability to evolving project needs.
+          My core stack is TypeScript, Node.js, and Python, with React for product
+          interfaces and Rust/Anchor for Solana programs.
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-8 gap-6 mt-8 mb-5">
@@ -285,11 +285,10 @@ const Skills = () => {
                 Front-End Development
               </h3>
               <p className="text-[#C5C8D3] text-base leading-7">
-                I design and develop user interfaces for websites, web
-                applications, mobile applications, DApps and utilities focusing
-                on creating responsive, visually appealing, and user-friendly,
-                seamless, interactive frontends that integrate effectively with
-                secure backend systems.
+                React and Next.js applications, from onboarding and dashboards
+                to wallet connection and transaction signing. I&apos;ve built
+                5+ EVM dApp frontends across Base and BSC, alongside web
+                interfaces for trading, streaming, and AI products.
               </p>
             </div>
             <div className="hidden lg:block absolute bottom-0 left-0 skill-card-image">
@@ -308,9 +307,9 @@ const Skills = () => {
                   Backend Development
                 </h3>
                 <p className="text-[#C5C8D3] text-base leading-7">
-                  I build and manage server-side applications, ensuring they
-                  are efficient, secure, and scalable for handling data and
-                  user requests.
+                  Node.js/NestJS and Python/FastAPI services, PostgreSQL and MongoDB,
+                  background jobs, and WebSockets. My work includes trading
+                  execution, subscriptions, and automated platform fees.
                 </p>
               </div>
               <div className="hidden lg:flex items-center absolute inset-y-0 right-10 skill-card-image">
@@ -339,10 +338,9 @@ const Skills = () => {
                   Web3 Development
                 </h3>
                 <p className="text-[#C5C8D3] text-base leading-7">
-                  I develop decentralized applications (dApps) and web3
-                  utilities on blockchain platforms, primarily using EVM-based
-                  chains and Solana, to create secure, scalable, and
-                  user-friendly solutions.
+                  Rust/Anchor programs and backend integrations on Solana.
+                  At Veilo Layer, I co-designed the contracts and services behind
+                  shielded balances, private transfers, and swaps.
                 </p>
               </div>
             </div>
@@ -370,11 +368,9 @@ const Skills = () => {
                   Mobile Development
                 </h3>
                 <p className="text-[#C5C8D3] text-base leading-7">
-                  I develop mobile apps that are fast, intuitive, and
-                  cross-platform ready. Whether it&apos;s building with React
-                  Native or optimizing for iOS and Android, I focus on
-                  performance, clean architecture, and delivering a seamless
-                  user experience.
+                  React Native applications for iOS and Android. I ship wallet
+                  features across Veilo Layer&apos;s mobile apps and have managed
+                  mobile releases and app store compliance at Alpha Developments.
                 </p>
               </div>
             </div>
@@ -383,20 +379,20 @@ const Skills = () => {
 
         <div ref={otherSkillsRef} className="text-center">
           <h5 ref={otherSkillsHeadingRef} className="mb-6 text-xl">
-            Other skills include
+            Supporting work
           </h5>
           <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
             <div className="small-card bg-[#131415] p-4 flex gap-3 items-center rounded-[8px]">
               <Image src={StarImage} alt="" aria-hidden="true" width={24} draggable={false} />
-              <p>Smart contracts (for Solana using Rust)</p>
+              <p>Docker &amp; GitHub Actions</p>
             </div>
             <div className="small-card bg-[#131415] p-4 flex gap-3 items-center rounded-[8px]">
               <Image src={StarImage} alt="" aria-hidden="true" width={24} draggable={false} />
-              <p>AI Powered Platforms</p>
+              <p>LLM &amp; AI integrations</p>
             </div>
             <div className="small-card bg-[#131415] p-4 flex gap-3 items-center rounded-[8px]">
               <Image src={StarImage} alt="" aria-hidden="true" width={24} draggable={false} />
-              <p>Automated bots (on Telegram and X)</p>
+              <p>Telegram &amp; X automation</p>
             </div>
           </div>
         </div>

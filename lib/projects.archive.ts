@@ -2,9 +2,6 @@ import type { Project } from "./projects";
 import Vaultspin1 from "@/public/images/projects/vaultspin1.png";
 import Vaultspin2 from "@/public/images/projects/vaultspin2.png";
 import Vaultspin3 from "@/public/images/projects/vaultspin3.png";
-import Areaa1 from "@/public/images/projects/areaa1.png";
-import Areaa2 from "@/public/images/projects/areaa2.png";
-import Areaa3 from "@/public/images/projects/areaa3.png";
 import Spiderpig1 from "@/public/images/projects/spiderpig1.png";
 import Spiderpig2 from "@/public/images/projects/spiderpig2.png";
 import Spiderpig3 from "@/public/images/projects/spiderpig3.jpg";
@@ -18,8 +15,7 @@ import Libra3 from "@/public/images/projects/libra3.png";
 /**
  * Parked work — kept intact but deliberately not rendered.
  *
- * The public list in `projects.ts` is capped at five so the portfolio reads as
- * depth in one area rather than a contract-work grab bag. Everything below is
+ * The public list in `projects.ts` is curated around the strongest examples. Everything below is
  * still real, shipped work; it just dilutes the signal when shown alongside the
  * protocol and real-time systems projects.
  *
@@ -28,34 +24,6 @@ import Libra3 from "@/public/images/projects/libra3.png";
  * so it costs nothing in the bundle.
  */
 export const archivedProjects: Project[] = [
-  {
-    id: "areaa",
-    title: "AREAA – Campus Commerce & Discovery Platform",
-    description:
-      "A campus-focused marketplace that connects students with vendors, service providers, and delivery riders. Features product discovery, service listings, orders, payments, delivery flow, reviews, and admin management.",
-    longDescription:
-      "AREAA is a campus commerce and discovery platform built to help students find quality goods and services around their campus. The platform connects buyers, vendors, service providers, riders, and admins in one system. It supports vendor onboarding, product and service listings, search and filtering, order placement, payment links, delivery tasks, reviews, and dispute handling. The goal is to make campus buying, selling, service booking, and delivery more organized and accessible.",
-    technologies: [
-      "Next.js",
-      "TypeScript",
-      "Node.js",
-      "Express",
-      "MongoDB",
-      "Redis",
-      "AWS S3",
-      "Paystack",
-      "Google OAuth",
-      "Leaflet",
-      "Zustand",
-      "React Query",
-    ],
-    date: "2026",
-    projectType: "Campus Commerce Platform",
-    client: "AREAA",
-    url: "https://areaa.com.ng",
-    image: Areaa1,
-    gallery: [Areaa1, Areaa2, Areaa3],
-  },
   {
     id: "vaultspin",
     title: "VaultSpin – Pack Opening & Gaming Platform",

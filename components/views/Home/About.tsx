@@ -66,8 +66,7 @@ const About = () => {
           About Me
         </h2>
 
-        {/* Availability and timezone up front — the two things a recruiter needs
-            before they can decide which role you're even eligible for. */}
+        {/* Role interests are explicit; employment arrangements stay factual. */}
         <div ref={statusRef} className="flex flex-wrap items-center gap-3 text-sm">
           <span className="inline-flex items-center gap-2 rounded-full border border-[#4ADE80]/30 bg-[#4ADE80]/[0.07] px-4 py-2 text-[#4ADE80] font-medium">
             <span
@@ -77,36 +76,37 @@ const About = () => {
             Open to Senior &amp; Founding Engineer roles
           </span>
           <span className="inline-flex items-center rounded-full border border-white/10 bg-[#131415] px-4 py-2 text-[#C5C8D3]">
-            Remote &middot; Africa
+            Lagos, Nigeria &middot; UTC+1
           </span>
         </div>
 
         <p ref={p1Ref}>
-          I&apos;m a software engineer with 5+ years building production systems
-          end to end. I&apos;m currently one of five founding engineers at Veilo,
-          a privacy protocol on Solana, where I co-designed the Rust and Anchor
-          programs and the off-chain services behind shielded balances,
-          username-based private transfers, and in-wallet swaps — with
-          zero-knowledge proofs generated on the user&apos;s device and settled
-          through a relayer network.
+          At Veilo Layer, I joined a founding team of five engineers on contract to build a Solana
+          privacy wallet. I co-designed and implemented Rust/Anchor programs
+          and backend services for shielded balances, private username transfers,
+          and in-wallet swaps. I also ship features across the web app, mobile
+          apps, and Chrome extension.
         </p>
         <p ref={p2Ref}>
-          In parallel I lead a five-developer team at Alpha Developments, owning
-          architecture, sprint planning, and code review across several Web3
-          product lines — a real-time trading system, a live-streaming platform,
-          and an AI agent marketplace with 2,500+ registered users. Most of that
-          work sits where a hard backend problem meets an interface someone
-          actually has to use: NestJS and Node services, PostgreSQL, MongoDB and
-          Redis, queue-backed pipelines and WebSocket infrastructure, with
-          Next.js and React Native clients on top.
+          I work full time as Lead Software Engineer &amp; Technical Partner at
+          Alpha Developments. I have led 5+ developers across project teams,
+          designed systems, reviewed code, and mentored developers. My work
+          includes trading automation for 100+ users, live streaming with LiveKit
+          for Turbo, EVM app interfaces, and Docker and CI/CD for 3+ backend services.
         </p>
         <p ref={p3Ref}>
-          I&apos;d rather own something from design through production than hand
-          it off at the API boundary — the schema, the deploy pipeline, the
-          monitoring, and the bug report that lands three weeks later. I&apos;ve
-          shipped to web, iOS, Android, and browser extensions, and I&apos;m
-          equally at home writing a Solana program in Rust or cutting a release
-          for the App Store.
+          On contract at Areaa Technologies, I built the Express/TypeScript API,
+          Next.js website, and admin dashboard, with another developer contributing
+          to the backend. I built buyer and merchant pages, order and dispute
+          screens, and Paystack integrations for checkout, merchant payments, and
+          payouts. The frontend uses TanStack Query and Zustand.
+        </p>
+        <p>
+          I like taking responsibility for a system through its whole life:
+          the schema, the API, the interface, the deployment, and the bug report
+          that arrives after launch. Over 5+ years, that has taken me from MERN
+          applications to trading systems and Solana programs. The common thread
+          is staying with the work once people start using it.
         </p>
       </Container>
     </div>

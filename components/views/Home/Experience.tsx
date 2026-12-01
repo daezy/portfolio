@@ -17,31 +17,47 @@ interface ExperienceItem {
 }
 const experienceData: ExperienceItem[] = [
   {
+    id: 5,
+    title: "Software Engineer (Contract)",
+    company: "Areaa Technologies",
+    companyUrl: "https://www.areaa.com.ng/",
+    period: "Mar 2026 - Present",
+    location: "",
+    responsibilities: [
+      "Built the Express/TypeScript backend API, Next.js client website, and admin dashboard for a campus commerce platform",
+      "Built React/Next.js pages for buyer and merchant checkout, orders, and payout settings, plus admin screens for orders, payout reviews, and disputes using TanStack Query and Zustand",
+      "Worked with one other developer who contributed to parts of the backend",
+      "Integrated Paystack for buyer checkout, merchant payments, and payouts. Verified webhook signatures and held vendor earnings until delivery was confirmed",
+    ],
+  },
+  {
     id: 1,
-    title: "Software Engineer",
-    company: "Veilo",
+    title: "Software Engineer (Contract)",
+    company: "Veilo Layer",
     companyUrl: "https://www.veilo.network/",
     period: "Dec 2025 - Present",
     location: "Remote",
     responsibilities: [
       "Joined as one of five founding engineers building a Solana privacy wallet ecosystem that replaces address-based ownership with proof-based ownership",
       "Co-designed and implemented the core smart contract logic (Rust/Anchor) and off-chain backend services powering shielded balances, username-based private transfers, and in-wallet swaps",
+      "Built atomic swaps and private positions for memecoins and tokenized stocks directly from private balances, without moving funds to a third party wallet to trade and then shielding them again",
       "Ship features across the protocol, web dApp, iOS/Android apps, and Chrome extension wallet",
     ],
   },
   {
     id: 2,
-    title: "Lead Software Engineer (Web3)",
+    title: "Lead Software Engineer & Technical Partner (Full time)",
     company: "Alpha Developments",
     companyUrl: "https://www.alphadevelopments.org/",
     period: "Oct 2023 - Present",
     location: "Hybrid",
     responsibilities: [
-      "Lead a team of 5 developers across multiple Web3 product lines, owning system architecture, sprint planning, and code reviews",
+      "Led 5+ developers across project teams on multiple Web3 product lines, owning system architecture, sprint planning, and code reviews",
       "Engineered a multi-user automated trading bot with real-time trade execution, subscription logic, and fee automation, serving 100+ users",
       "Launched an XRPL staking dApp that reached $40K in total value locked (TVL)",
       "Shipped 10+ products: Telegram automation bots, X (Twitter) API integrations, Turbo (a Kick.com-style live-streaming platform), and an AI agent marketplace with 2,500+ registered users",
       "Developed 5+ EVM dApp frontends and wallet integrations across Base and BSC",
+      "Built live streaming with LiveKit for Turbo, a Next.js/NestJS platform for creators and viewers",
       "Implemented Docker-based CI/CD pipelines for 3+ backend services and managed production deployments, monitoring, and app store compliance",
     ],
   },
@@ -52,8 +68,8 @@ const experienceData: ExperienceItem[] = [
     period: "Jul 2021 - Sep 2023",
     location: "Remote",
     responsibilities: [
-      "Delivered 5+ production web applications end-to-end for startups and small businesses using the MERN stack",
-      "Designed responsive, component-driven UIs with Tailwind CSS and built 5+ high-conversion landing pages, collaborating directly with founders",
+      "Built landing pages, business websites, and MERN applications for businesses and projects",
+      "Designed responsive interfaces with Tailwind CSS and worked directly with founders on landing pages and business websites",
       "Owned the full project lifecycle, from scoping and architecture through deployment and post-launch support",
     ],
   },
@@ -75,7 +91,7 @@ const Experience = () => {
   const h2Ref = useRef<HTMLHeadingElement>(null);
   const pRef = useRef<HTMLParagraphElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const [expandedId, setExpandedId] = useState<number | null>(1);
+  const [expandedId, setExpandedId] = useState<number | null>(5);
 
   const toggleExpand = (id: number) => {
     setExpandedId(expandedId === id ? null : id);
@@ -175,8 +191,8 @@ const Experience = () => {
           Experience
         </h2>
         <p ref={pRef} className="text-[#C5C8D3] text-lg mb-7">
-          A look at where I&apos;ve worked, what I&apos;ve built, and how
-          I&apos;ve grown along the way.
+          My responsibilities across founding teams, engineering leadership,
+          and independent development.
         </p>
 
         <div className="space-y-6">
@@ -228,7 +244,7 @@ const Experience = () => {
                 <div className="px-5 sm:px-8 pb-6">
                   <div className="flex flex-wrap items-center gap-3 mb-6 text-[#C5C8D3] italic text-sm">
                     <span>{exp.period}</span>
-                    <div className="flex items-center gap-2">
+                    {exp.location && <div className="flex items-center gap-2">
                       <svg
                         className="w-4 h-4 text-[#4A9EFF]"
                         fill="currentColor"
@@ -242,7 +258,7 @@ const Experience = () => {
                         />
                       </svg>
                       <span>{exp.location}</span>
-                    </div>
+                    </div>}
                     {exp.companyUrl && (
                       <a
                         href={exp.companyUrl}

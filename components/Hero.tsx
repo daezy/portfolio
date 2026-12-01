@@ -98,39 +98,46 @@ const Hero = () => {
   return (
     <header ref={heroRef} className="hero-image flex items-center relative">
       <div className="hero-content max-w-[1280px] mx-auto w-full pt-20 pb-16 lg:py-44 flex flex-col lg:flex-row items-center justify-center lg:justify-between gap-8 lg:gap-20 px-5 md:px-8">
-        <div className="text-center lg:text-left order-last lg:order-first">
+        <div className="min-w-0 text-center lg:text-left order-last lg:order-first">
           <h1
             ref={h1Ref}
             className="font-display font-extrabold text-hero mb-5"
           >
-            Hey, I&apos;m Daniel
+            I build software
             <br className="hidden sm:block" />
-            {" "}Ezet Onoriode
+            {" "}for the web and blockchain.
           </h1>
           <p
             ref={pRef}
             className="text-[#C5C8D3] text-xl font-normal tracking-wide max-w-[500px] mx-auto lg:mx-0"
           >
-            Software Engineer with 5+ years of experience. Turning ideas into powerful digital experiences.
+            I&apos;m Daniel Ezet Onoriode, a software engineer with 5+ years
+            building APIs, payments, and apps for web and mobile. I&apos;m a
+            founding engineer at Veilo Layer and Lead Software Engineer &amp;
+            Technical Partner at Alpha Developments. I work with TypeScript,
+            React, Node.js, Python, and Rust.
           </p>
-          <div ref={btnGroupRef} className="btn-group flex gap-3 mt-5 justify-center lg:justify-start">
+          <div ref={btnGroupRef} className="btn-group flex flex-wrap gap-3 mt-6 justify-center lg:justify-start">
             <a
-              href="https://drive.google.com/file/d/1-DZSWsUILDoGg0vrERA6H4qu7Rt3ISFw/view?usp=sharing"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#projects"
               className="inline-block bg-[#1C66C2] border border-[#FFFFFF33] text-white px-9 py-4 rounded-full transition-colors text-sm font-semibold"
             >
-              View Resume
+              Explore my work
             </a>
             <a
-              href="#contact"
-              className="inline-block bg-transparent border border-[#1C66C2] text-[#1C66C2] px-9 py-4 rounded-full hover:bg-[#1C66C2] hover:text-white transition-colors text-sm font-semibold"
+              href="#resumes"
+              className="inline-block bg-transparent border border-[#4A9EFF] text-[#4A9EFF] px-9 py-4 rounded-full hover:bg-[#1C66C2] hover:text-white transition-colors text-sm font-semibold"
             >
-              Contact Me
+              View résumés
             </a>
+            <div className="basis-full flex justify-center lg:justify-start gap-6 mt-2 text-base text-[#C5C8D3]">
+              <a href="https://github.com/daezy" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">GitHub</a>
+              <a href="https://www.linkedin.com/in/daniel-onoriode-ezet-48324a303/" target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">LinkedIn</a>
+              <a href="#contact" className="underline underline-offset-4 hover:text-white">Contact me</a>
+            </div>
           </div>
         </div>
-        <div ref={imageRef} className="img-hero w-[180px] sm:w-[220px] lg:w-[381px] flex-shrink-0 order-first lg:order-last">
+        <div ref={imageRef} className="img-hero w-[180px] sm:w-[220px] lg:w-[300px] flex-shrink-0 order-first lg:order-last">
           <Image src={Me} alt="Daniel Ezet Onoriode" className="rounded-full w-full h-auto" draggable={false} />
         </div>
 
