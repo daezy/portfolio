@@ -122,7 +122,7 @@ const Hero = () => {
               Explore my work
             </a>
             <a
-              href="/resumes/Daniel_Onoriode_Ezet_Resume_Software_Engineer.pdf"
+              href="https://drive.google.com/file/d/1GJ7Yyc8SGwJ2jbmTFHwJOCf9xaxNPPtG/view"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-block bg-transparent border border-[#4A9EFF] text-[#4A9EFF] px-9 py-4 rounded-full hover:bg-[#1C66C2] hover:text-white transition-colors text-sm font-semibold"
